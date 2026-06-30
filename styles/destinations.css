@@ -1,0 +1,122 @@
+.destination-tools {
+  display: flex;
+  margin-bottom: 35px;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.destination-tools input,
+.destination-tools select {
+  height: 48px;
+  padding: 0 15px;
+  color: var(--ink);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  outline: none;
+}
+
+.destination-tools input {
+  width: 230px;
+}
+
+.destination-tools input:focus,
+.destination-tools select:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(36, 91, 120, 0.14);
+}
+
+.status-message,
+.empty-message {
+  color: var(--muted);
+  text-align: center;
+}
+
+.empty-message {
+  grid-column: 1 / -1;
+  padding: 70px 20px;
+  background: var(--sand);
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.destination-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.destination-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-5px);
+}
+
+.destination-card img {
+  height: 320px;
+  object-fit: cover;
+}
+
+.destination-info {
+  padding: 26px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  color: var(--orange);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.destination-info h2 {
+  margin: 8px 0 10px;
+  font-size: 1.8rem;
+}
+
+.destination-info p {
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .destination-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .destination-card img {
+    height: 270px;
+  }
+
+  .destination-tools label,
+  .destination-tools input,
+  .destination-tools select {
+    width: 100%;
+  }
+
+  .card-meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 320px) {
+  .destination-info {
+    padding: 20px;
+  }
+}

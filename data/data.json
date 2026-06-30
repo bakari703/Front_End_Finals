@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Old Tbilisi",
+    "type": "City",
+    "bestTime": "April–June",
+    "image": "images/travel/tbilisi.jpg",
+    "description": "Walk through old streets, wooden balconies, sulphur baths, and hilltop views."
+  },
+  {
+    "name": "Svaneti",
+    "type": "Mountains",
+    "bestTime": "June–September",
+    "image": "images/travel/svaneti.jpg",
+    "description": "Discover dramatic peaks, wildflower valleys, hiking paths, and historic towers."
+  },
+  {
+    "name": "Batumi Coast",
+    "type": "Coast",
+    "bestTime": "May–September",
+    "image": "images/travel/batumi.jpg",
+    "description": "Enjoy the Black Sea, long seaside walks, green parks, and a relaxed atmosphere."
+  },
+  {
+    "name": "Kakheti",
+    "type": "Countryside",
+    "bestTime": "September–October",
+    "image": "images/travel/kakheti.jpg",
+    "description": "Explore Georgia's wine region, quiet landscapes, local food, and family cellars."
+  },
+  {
+    "name": "Tbilisi Streets",
+    "type": "City",
+    "bestTime": "All year",
+    "image": "images/travel/city.jpg",
+    "description": "Find cafés, small shops, Georgian details, and everyday life around every corner."
+  },
+  {
+    "name": "Tbilisi Riverside",
+    "type": "City",
+    "bestTime": "March–November",
+    "image": "images/travel/mtskheta.jpg",
+    "description": "Follow the river through the city and see a different mix of old and new Georgia."
+  }
+]
