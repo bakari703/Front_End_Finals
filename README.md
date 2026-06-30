@@ -1,32 +1,28 @@
 # Wander Georgia
 
-Wander Georgia is a responsive travel guide built with semantic HTML5, CSS, and vanilla JavaScript.
+Wander Georgia is a simple responsive travel guide website about Georgia. The project introduces visitors to Georgian cities, mountains, wine regions, coastal places, and basic travel ideas.
+
+The website is built with HTML, CSS, JavaScript, and JSON. It does not use any large framework, so the structure is easy to read and understand.
 
 ## Pages
 
-- `index.html` — home page and featured places
-- `destinations.html` — destinations loaded from JSON with search and filtering
-- `about.html` — project story, travel tips, and a sample itinerary
-- `register.html` — registration form with JavaScript validation
+- `index.html` - Home page with the main introduction, travel facts, featured places, and call-to-action section.
+- `destinations.html` - Destinations page where users can browse, search, and filter places.
+- `about.html` - About page with information about the guide, travel tips, and a simple itinerary.
+- `register.html` - Registration page with a form and basic validation.
 
-## Course requirements
+## Features
 
-- Semantic HTML5 tags and hover transitions
-- Responsive layouts at 1024px, 768px, 480px, and 320px
-- Google Fonts
-- Required form fields, regex validation, and show/hide password buttons
-- Mobile burger menu
-- Destination data loaded with `fetch()` and `async/await`
-- Search and dropdown filtering
-- Cookie choice saved in `localStorage`
-- Header change on scroll and a back-to-top button
+- Responsive layout for desktop and mobile screens
+- Shared header and footer across all pages
+- Mobile navigation menu
+- Back-to-top button
+- Cookie notice using browser storage
+- Destination cards loaded from JSON data
+- Search and filter functionality on the destinations page
+- Registration form validation
+- Password show/hide buttons
+- Clear file structure with separate CSS files for each page
 
-## Run locally
-
-The destination cards use `fetch()`, so run the project with a local server:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
+## Website Link
+- https://bakari703.github.io/Front_End_Finals/index.html
